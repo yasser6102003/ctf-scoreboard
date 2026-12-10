@@ -10,7 +10,7 @@ spec:
       securityContext: { runAsNonRoot: true, runAsUser: 10001, fsGroup: 10001 }
       containers:
         - name: app
-          image: ghcr.io/yasser6102003/ctf-scoreboard:d3737919c994d87bc0418a55bf3062b147619824
+          image: ghcr.io/yasser6102003/ctf-scoreboard@sha256:144fdad9a49dc8b4fb22747062a3f8a6b97369ffee560e6eb1143ee5c1bdf4cb   # commit 5325210, attested by ci.yml
           ports: [{ name: http, containerPort: 8000 }]
           env:
             - { name: DATABASE_URL, value: "sqlite:////data/scoreboard.db" }
